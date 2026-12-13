@@ -1,0 +1,22 @@
+,тип при чтении,пропуски train,пропуски test
+category,string,0,0.0
+day,int8,0,0.0
+item_age_days,float32,0,0.0
+item_id,string,0,0.0
+location_id,string,0,0.0
+pctr,float64,0,0.0
+price,float32,0,0.0
+price_vs_user_logcat_median_7d,float32,1271845,387829.0
+query,string,46,0.0
+search_id,string,0,0.0
+target,int8,0,
+title,string,17,10.0
+user_history_present,float32,33,0.0
+user_item_hours_since_view,float32,3225636,976233.0
+user_item_views_7d,float32,33,0.0
+user_known,float32,33,0.0
+user_logcat_hours_since_view,float32,1243611,380898.0
+user_logcat_median_view_price_7d,float32,1250611,382656.0
+user_logcat_view_share_7d,float32,836020,222989.0
+user_logcat_views_7d,float32,33,0.0
+user_views_7d,float32,33,0.0

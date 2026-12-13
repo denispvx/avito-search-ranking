@@ -1,0 +1,3 @@
+solution,ndcg,searches,source
+2 MLP + 3 LightGBM,0.30135780,10466,подтверждено автором
+E5 Fusion + LightGBM,0.30744672,10466,подтверждено автором

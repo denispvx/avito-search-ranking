@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+pyarrow==24.0.0
+scikit-learn==1.9.0
+lightgbm==4.6.0
+torch==2.14.1+cu126
+transformers==5.27.1
+huggingface_hub==2.7.0
+matplotlib==3.10.9
+nbformat==5.10.4
+nbclient==0.11.0
+ipykernel==7.3.0
+pytest==9.0.3
+jupyterlab==4.5.8
